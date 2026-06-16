@@ -1,0 +1,17 @@
+data/input/
+tests/
+etl/
+
+.git
+__pycache__
+
+.venv
+venv
+.env
+env
+
+*.pyc
+*.log
+.DS_Store
+.vscode/
+*.sqlite

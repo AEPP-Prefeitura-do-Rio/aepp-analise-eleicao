@@ -1,0 +1,8 @@
+__pycache__
+.env
+env
+docs/
+desktop.ini
+.ruff_cache
+
+data/intermediarios/xlsx
